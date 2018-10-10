@@ -7,3 +7,9 @@ t2t-trainer  --data_dir=./data  --t2t_usr_dir=./  --problem=translate_enzh_token
 ```
 t2t-decoder   --t2t_usr_dir=./   --data_dir=./data   --problem=translate_enzh_token   --model=$MODEL   --hparams_set=transformer   --output_dir=./output   --decode_hparams="beam_size=4,alpha=0.6"   --decode_from_file=./data/test.txt   --decode_to_file=translation.zh
 ```
+
+3、生成提交结果
+```
+./wrap_xml.pl en ../../../../challenger_mt/mt/data/ai_challenger_MTEnglishtoChinese_testA_20180827_en.sgm Toy < ../../../../challenger_mt/mt/output1/decode/decode_output.sgm > decoder-output.sgp
+```
+注意：生成提交文件后缀必须是sgm。
