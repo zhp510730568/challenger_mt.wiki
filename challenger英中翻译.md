@@ -5,7 +5,7 @@ t2t-trainer  --data_dir=./data  --t2t_usr_dir=./  --problem=translate_enzh_token
 
 2、预测
 ```
-t2t-decoder   --t2t_usr_dir=./   --data_dir=./data   --problem=translate_enzh_token   --model=$MODEL   --hparams_set=transformer   --output_dir=./output   --decode_hparams="beam_size=4,alpha=0.6"   --decode_from_file=./data/test.txt   --decode_to_file=translation.zh
+t2t-decoder   --t2t_usr_dir=./   --data_dir=./data   --problem=translate_enzh_token   --model=transformer  --hparams_set=transformer_big_single_gpu   --output_dir=./output2   --decode_hparams="beam_size=6,alpha=0.6"   --decode_from_file=./data/test.txt   --decode_to_file=translation.zh
 ```
 
 3、生成提交结果
