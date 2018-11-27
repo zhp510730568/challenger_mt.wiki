@@ -1,6 +1,6 @@
 1、训练
 ```
-t2t-trainer  --data_dir=./data  --t2t_usr_dir=./  --problem=translate_enzh_token  --model=transformer  --hparams_set=transformer_base_single_gpu  --output_dir=./output2/ --job-dir=./output2/ --train_steps=1000000 --hparams='batch_size=6000,' --save_checkpoints_secs=3600 --schedule=train
+t2t-trainer  --data_dir=./data1  --t2t_usr_dir=./  --problem=translate_enzh_token  --model=transformer  --hparams_set=transformer_base_single_gpu  --output_dir=./output4/ --job-dir=./output4/ --train_steps=2000000 --hparams='batch_size=6000,max_length=100' --save_checkpoints_secs=3600 --schedule=train
 ```
 
 2、预测
